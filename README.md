@@ -42,7 +42,7 @@ flowchart LR
 
 - Original data: proprietary BEAC transaction data (**not published**)
 - Public repo: use a synthetic transaction dataset for demonstration
-  *(TODO: generate before making the repo public)*
+  
 
 ## Methodology
 
