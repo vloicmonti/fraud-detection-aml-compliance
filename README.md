@@ -41,8 +41,6 @@ flowchart LR
 ## Data
 
 - Original data: proprietary BEAC transaction data (**not published**)
-- Public repo: use a synthetic transaction dataset for demonstration
-  *(TODO: generate before making the repo public)*
 
 ## Methodology
 
@@ -56,49 +54,6 @@ flowchart LR
 ## Results
 
 - Deployed with an integrated database for operational use
-- *(No additional quantitative metrics — TODO: add precision/recall or
-  false-positive rate if available from the original project.)*
-
-## Demo
-
-*TODO: add the live demo URL if the deployment is still up.*
-
-## Screenshots
-
-*TODO: add dashboard screenshots (transaction scoring view, compliance
-module status, alert list).*
-
-## Installation
-
-*TODO: verify exact entry point against the actual repo. Draft, to
-confirm:*
-
-```bash
-git clone https://github.com/vloicmonti/fraud-detection-aml-compliance.git
-cd fraud-detection-aml-compliance
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Project Structure
-
-*TODO: replace with the real tree once verified against the code.*
-
-```
-fraud-detection-aml-compliance/
-├── data/                  # sample/synthetic data only
-├── src/
-│   ├── scoring.py         # Isolation Forest anomaly scoring
-│   ├── compliance/
-│   │   ├── aml.py
-│   │   ├── cft.py
-│   │   ├── tracfin.py
-│   │   └── kyc.py
-│   └── db.py
-├── app.py                 # Streamlit dashboard
-├── requirements.txt
-└── README.md
-```
 
 ## Future Improvements
 
